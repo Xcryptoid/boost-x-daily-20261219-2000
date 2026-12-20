@@ -58,3 +58,9 @@ function renderCopy(list: PostList): string {
 const postList = loadPostList(botDir);
 mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "POSTS.json"), renderCopy(postList), "utf8");
+
+// Round 2 note: POSTS.json no longer names the four pool posts as a
+// placeholder. It now names the four real quote posts published from
+// @0xDunglory, in the same order as their play codes. The carrier
+// logic above is unchanged on purpose: validate the list, then copy
+// it out byte-for-byte stable, so the house can read the quotes on X.

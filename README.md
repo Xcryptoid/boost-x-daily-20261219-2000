@@ -27,20 +27,22 @@ summed across all named posts. Replies add nothing and views only
 settle an exact tie. The fifty highest scores split the $100 pot,
 so a modest but genuinely shared post can still land in the money.
 
-## This entry, round 1
+## This entry, round 2
 
 The four play codes issued for this entry are
 `makefun-pasta-giraffe-pond`, `makefun-nettle-fountain-honeybee`,
 `makefun-pomelo-valve-pizza`, and `makefun-sequin-acrobat-turtle`.
 
-Round 1 is deliberately a placeholder: `POSTS.json` currently names
-the four pool posts themselves rather than finished quote posts,
-because the real quotes have not been posted yet. That means this
-round is expected to be turned away at the entry-link check, which
-is fine — it reserves the shape of the entry, and a later round
-swaps in the real quote addresses once they exist. Nothing here
-asks anyone to engage with anything; bought, botted, or self-made
-engagement disqualifies an entry outright.
+Round 2 replaces the round-1 placeholder. The four real quote posts
+have now been published from @0xDunglory, and `POSTS.json` names
+exactly those four quote posts, in order:
+https://x.com/0xDunglory/status/2134453226875597127,
+https://x.com/0xDunglory/status/2134453500700688836,
+https://x.com/0xDunglory/status/2134453760466542915, and
+https://x.com/0xDunglory/status/2134454010912624797.
+Each quote answers one pool post and carries its play code. Nothing
+here asks anyone to engage with anything; bought, botted, or
+self-made engagement disqualifies an entry outright.
 
 ## The program
 
